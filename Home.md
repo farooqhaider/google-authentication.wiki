@@ -12,11 +12,11 @@ cd google-authentication
 
 Once source code is cloned and heroku installed; open heroku terminal and type following commands.
 
-# it will ask you for heroku email and password
+it will ask you for heroku email and password
 > heroku login
-# it will create new app on heroku
+it will create new app on heroku
 > heroku create
-# this step will fetch codebase to heroku, build, install required gems and deploy app
+this step will fetch codebase to heroku, build, install required gems and deploy app
 > git push heroku master
 # you should see deployed app path. Sample path(https://sheltered-beach-8964.herokuapp.com)
 # execute migrations to create table in postgresql
