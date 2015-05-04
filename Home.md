@@ -30,5 +30,6 @@ this step will fetch codebase to heroku, build, install required gems and deploy
 # heroku config:set GOOGLE_APP_ID=521218511066-m208ppirf66ugasqj3brkfcteg5dq2n3.apps.googleusercontent.com
  set up the google API secret key in heroku environment variables
 # heroku config:set GOOGLE_SECRET=sRGreuI4E0lT04_84fB1W4Jy
+ Access the deployed App using dynamically created name.
 > This App Id and Secret is only for demostration, please don't use it. Create a new app.
- access the deployed App using dynamically created name.
+
