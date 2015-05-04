@@ -5,7 +5,7 @@ Deployment using Heroku:
 Download heroku client for required OS.
 https://toolbelt.heroku.com/
 
-git clone https://github.com/farooqhaider/google-authentication.git.
+git clone https://github.com/farooqhaider/google-authentication.git
 
 cd google-authentication
 
