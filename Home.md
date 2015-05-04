@@ -18,7 +18,8 @@ Once source code is cloned and heroku installed; open heroku terminal and type f
 > heroku create
 # this step will fetch codebase to heroku, build, install required gems and deploy app
 > git push heroku master
-# this will execute migrations to create table in postgresql
+# you should see deployed app path. Sample path(https://sheltered-beach-8964.herokuapp.com)
+# execute migrations to create table in postgresql
 > heroku run rake db:migrate
 # Set up the google API app id in environment variables
 # Use your own app under (https://console.developers.google.com/project) and get google app id/ secret.
