@@ -1,0 +1,29 @@
+Welcome to the google-authentication wiki!
+
+Deployment using Heroku:
+
+Download heroku client for required OS.
+https://toolbelt.heroku.com/
+
+mkdir git
+cd git
+git clone https://github.com/farooqhaider/google-authentication.git
+cd google-authentication
+
+Once source code is cloned and heroku installed; open heroku terminal and type following commands.
+
+# it will ask you for heroku username and password
+> heroku login
+# it will create new app on heroku
+> heroku create
+# this step will install required gems and deploy app
+> git push heroku master
+# this will execute migrations to create table in postgresql
+> heroku run rake db:migrate
+# Set up the google API app id in environment variables
+# Use your own app under (https://console.developers.google.com/project) and get google app id/ secret.
+# App Id and secret mentioned below are used for testing.
+> heroku config:set GOOGLE_APP_ID=521218511066-m208ppirf66ugasqj3brkfcteg5dq2n3.apps.googleusercontent.com
+# set up the google API secret key in heroku environment variables
+> heroku config:set GOOGLE_SECRET=sRGreuI4E0lT04_84fB1W4Jy
+# access the deployed App using dynamically created name.
