@@ -12,7 +12,7 @@ cd google-authentication
 
 Once source code is cloned and heroku installed; open heroku terminal and type following commands.
 
-# it will ask you for heroku username and password
+# it will ask you for heroku email and password
 > heroku login
 # it will create new app on heroku
 > heroku create
