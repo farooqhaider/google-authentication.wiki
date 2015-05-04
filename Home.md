@@ -23,7 +23,9 @@ Once source code is cloned and heroku installed; open heroku terminal and type f
 > heroku run rake db:migrate
 # Set up the google API app id in environment variables
 # Use your own app under (https://console.developers.google.com/project) and get google app id/ secret.
-# App Id and secret mentioned below are used for testing.
+# Also you will need to setup Redirect URI for oAuth google app. Go under API -> Credentials
+# Add newly heroku deployed app uri + /users/auth/google_oauth2/callback
+# Use App Id and secret from google project application to pass to heroku.
 > heroku config:set GOOGLE_APP_ID=521218511066-m208ppirf66ugasqj3brkfcteg5dq2n3.apps.googleusercontent.com
 # set up the google API secret key in heroku environment variables
 > heroku config:set GOOGLE_SECRET=sRGreuI4E0lT04_84fB1W4Jy
