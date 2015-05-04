@@ -23,8 +23,8 @@ this step will fetch codebase to heroku, build, install required gems and deploy
  Execute migrations to create table in postgresql
 # heroku run rake db:migrate
  Use your own app under (https://console.developers.google.com/project) and get google app id/ secret.
- Also you will need to setup Redirect URI for oAuth google app. Go under API -> Credentials
- Add newly heroku deployed app uri + /users/auth/google_oauth2/callback
+ Also you will need to setup Redirect URI for oAuth google app. Go under API -> Credentials.
+ Add newly heroku deployed app uri + /users/auth/google_oauth2/callback.
  Use App Id and secret from google project application to pass to heroku.
  Set up the google API app id in environment variables.
 # heroku config:set GOOGLE_APP_ID=521218511066-m208ppirf66ugasqj3brkfcteg5dq2n3.apps.googleusercontent.com
